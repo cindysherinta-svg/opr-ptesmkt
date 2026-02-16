@@ -1,0 +1,8 @@
+
+{
+  "name": "Sistem Pelaporan OPR PTE SMK Tamparuli",
+  "description": "Aplikasi penjanaan laporan satu muka surat (OPR) profesional untuk SMK Tamparuli dengan eksport PDF dan sokongan grid imej.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
